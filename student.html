@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Student Portal</title>
+  <link rel="stylesheet" href="student.css"/>
+</head>
+<body>
+  <header class="app-header">
+    <h1>Student Portal</h1>
+  </header>
+
+  <main class="container">
+    <!-- Search Bar -->
+    <div class="search-row">
+      <input id="searchInput" type="text" placeholder="Search" />
+      <button id="searchBtn" class="btn btn-search">Search</button>
+    </div>
+
+    <!-- Controls -->
+    <div class="controls">
+      <button data-action="az" class="btn">Sort A→Z</button>
+      <button data-action="za" class="btn">Sort Z→A</button>
+      <button data-action="marks" class="btn">Sort By Marks</button>
+      <button data-action="passing" class="btn">Sort By Passing</button>
+      <button data-action="class" class="btn">Sort By Class</button>
+      <button data-action="gender" class="btn">Sort By Gender</button>
+    </div>
+
+    <!-- Tables Wrapper -->
+    <section id="tablesWrapper">
+      <!-- JS se tables render hongi -->
+    </section>
+  </main>
+
+  <script src="student.js"></script>
+</body>
+</html>

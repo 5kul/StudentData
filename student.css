@@ -1,0 +1,146 @@
+:root{
+  --bg:#f1f1f1;
+  --card:#e6e6e6;
+  --text:#111;
+  --muted:#6b7280;
+  --border:#d1d5db;
+  --primary:#000;
+  --primaryText:#fff;
+}
+
+*{ box-sizing:border-box; }
+body{
+  margin:0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+  color:var(--text);
+  background:#fff;
+}
+
+/* Header (Student Portal) */
+.app-header{
+  background:var(--primary);
+  color:var(--primaryText);
+  padding:8px 14px;   /* 🔽 height kam kar diya */
+}
+
+.app-header h1{
+  margin:0;
+  font-size:20px;     /* Text size balanced */
+}
+
+.container{
+  padding:16px;
+  max-width:1100px;
+  margin:0 auto;
+}
+
+.search-row{
+  display:flex;
+  gap:12px;
+  margin-bottom:16px;
+}
+
+.search-row input{
+  flex:1;
+  padding:12px 14px;
+  border:1px solid var(--border);
+  border-radius:6px;
+  outline:none;
+  font-size:16px;
+}
+
+.btn{
+  background:var(--primary);
+  color:var(--primaryText);
+  border:none;
+  padding:12px 16px;
+  border-radius:8px;
+  cursor:pointer;
+  font-weight:600;
+}
+
+.btn:hover{ opacity:.9; }
+
+/* ✅ Search button ko alag style */
+.btn-search{
+  padding:14px 28px;  /* 🔼 bada kar diya */
+  font-size:17px;
+}
+
+/* Controls row */
+.controls{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:space-between;
+  gap:12px;
+  margin-bottom:18px;
+}
+
+/* Table styles */
+.table-card{
+  border:1px solid var(--border);
+  border-radius:8px;
+  overflow:hidden;
+  margin-top:20px;
+}
+
+table{
+  width:100%;
+  border-collapse:collapse;
+}
+
+thead{
+  background:var(--card);
+}
+
+th, td{
+  padding:12px;
+  border:1px solid var(--border);
+  text-align:left;
+  vertical-align:middle;
+}
+
+tbody tr:nth-child(even){
+  background:#fafafa;
+}
+
+.name-cell{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  font-weight:600;
+}
+
+.name-cell img{
+  width:34px;
+  height:34px;
+  border-radius:50%;
+  border:1px solid #ddd;
+  object-fit:cover;
+}
+
+.pill{
+  display:inline-block;
+  padding:4px 10px;
+  border-radius:999px;
+  font-size:12px;
+  font-weight:700;
+}
+
+.passing{ background:#dcfce7; color:#166534; }
+.failed{ background:#fee2e2; color:#991b1b; }
+
+.section-title{
+  margin:18px 0 8px;
+  font-size:18px;
+  color:#222;
+}
+
+/* small screens */
+@media (max-width:700px){
+  .controls{ justify-content:center; }
+  .btn{ flex:1 1 45%; }
+  th:nth-child(1), td:nth-child(1){ width:48px; }
+  th:nth-child(6), td:nth-child(6){ white-space:nowrap; }
+  td:nth-child(7){ word-break:break-all; }
+}
